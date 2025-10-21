@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Article - Madayaw TV Entertainment</title>
+    <link rel="icon" type="images" href="mtv.jpg">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap');
+        body { font-family: 'Poppins', sans-serif; background-color: #f8f9fa; }
+        .nav-link { position: relative; transition: color 0.3s ease; }
+        .nav-link::after { content: ''; position: absolute; width: 0; height: 2px; bottom: -5px; left: 0; background-color: #f59e0b; transition: width 0.3s ease; }
+        .nav-link:hover::after { width: 100%; }
+        .mobile-menu-container { transition: transform 0.3s ease-in-out; }
+        .mobile-menu-open { transform: translateX(0); }
+        .article-content h3 {
+            font-size: 1.5rem;
+            font-weight: 700;
+            margin-top: 2rem;
+            margin-bottom: 1rem;
+        }
+        .article-content p {
+            line-height: 1.75;
+            margin-bottom: 1.5rem;
+        }
+    </style>
+</head>
+<body class="bg-gray-100 text-gray-800">
+    
+    <!-- Header & Navigation -->
+    <header class="bg-white shadow-sm sticky top-0 z-50">
+        <div class="container mx-auto px-4 py-4 flex justify-between items-center">
+            <!-- Wrapper for Logo and Mobile Menu Button -->
+            <div class="flex justify-between items-center w-full md:w-auto">
+                <a href="index.html" class="text-2xl font-extrabold text-[#f59e0b] tracking-wider flex items-center cursor-pointer">
+                    Madayaw <span class="text-[#e21b1b]">TV</span> <span class="text-[#2563eb]">Entertainment</span>
+                    <img src="mtv.jpg" alt="Madayaw TV Entertainment Logo" class="w-8 h-8 ml-2">
+                </a>
+                <!-- Mobile menu button -->
+                <div class="md:hidden">
+                    <button id="mobile-menu-btn" class="text-gray-600 focus:outline-none">
+                        <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path></svg>
+                    </button>
+                </div>
+            </div>
+            
+            <nav id="main-nav" class="hidden md:flex flex-col md:flex-row space-y-2 md:space-y-0 md:space-x-8 text-base font-semibold items-center md:static absolute top-full left-0 w-full bg-white md:bg-transparent shadow-md md:shadow-none p-6 md:p-0 transition-all duration-300 ease-in-out">
+               <a href="about.html" class="nav-link text-gray-700 hover:text-[#2563eb] py-2">About Us</a>
+                <a href="team.html" class="nav-link text-gray-700 hover:text-[#2563eb] py-2">Our Team</a>
+                <a href="charity.html" class="nav-link text-gray-700 hover:text-[#2563eb] py-2">Charity Works</a>
+                <a href="contact.html" class="nav-link text-gray-700 hover:text-[#2563eb] py-2">Contact Us</a>
+            </nav>
+
+        </div>
+    </header>
+
+    <main>
+        <!-- Article Section -->
+        <section class="py-20 md:py-24">
+            <div class="container mx-auto px-4 max-w-4xl">
+                <div class="mb-8">
+                    <a href="index.html" onclick="history.back(); return false;" class="inline-block bg-[#e21b1b] text-white py-2 px-6 rounded-full text-base font-semibold hover:scale-105 transition-transform duration-300">
+                        &larr; Go Back
+                    </a>
+                </div>
+                <article class="bg-white p-8 md:p-12 rounded-xl shadow-lg">
+                    <header class="mb-8 text-center">
+                        <p class="text-sm text-gray-500">Published on <time datetime="2025-10-13">October 10, 2025. 9:30 AM.</time> by iBalita</p>
+                        <h1 class="text-3xl md:text-5xl font-extrabold text-gray-900 mt-2">𝐓𝐡𝐞 𝐮𝐧𝐜𝐨𝐨𝐫𝐝𝐢𝐧𝐚𝐭𝐞𝐝 𝐟𝐢𝐫𝐬𝐭 𝐫𝐞𝐬𝐩𝐨𝐧𝐝𝐞𝐫𝐬</h1>
+                    </header>
+                    <figure class="mb-8">
+                        <img src="article2.jpg  " alt="First Responders" class="w-full h-auto rounded-lg">
+                        <figcaption class="text-center text-sm text-gray-500 mt-2"></figcaption>
+                    </figure>
+                    <div class="article-content text-gray-800">
+                        <p><strong>𝐢𝐧𝐑𝐞𝐭𝐫𝐨𝐬𝐩𝐞𝐜𝐭|</strong> Human sa pagtay-og, wala pa man gideklara ang State of Calamity sa tibuok probinsya, dunay usa ka estudyante, usa ka grupo sa mga higala, ug usa ka ordinaryong indibidwal ang daling miaksyon sa mga nadungog nga hangyo sa mga komunidad nga nanginahanglan og tabang. Dako ang pasalamat, apan unsa may mensahe niini sa atuang gobyerno, partikular na sa disaster operations?</p>
+                        <p>Pamalandungi ang istorya sa pagtabang niining tulo ka pribadong tawo, apil na ang lihok sa atuang panggamhanan.</p>
+                        <h3>𝐓𝐡𝐞 𝐮𝐧𝐜𝐨𝐨𝐫𝐝𝐢𝐧𝐚𝐭𝐞𝐝 𝐟𝐢𝐫𝐬𝐭 𝐫𝐞𝐬𝐩𝐨𝐧𝐝𝐞𝐫𝐬</h3>
+                        <p><em>October 10, 2025. 9:30 AM.</em></p>
+                        <p>Life was measured in routines—the final minutes of a meeting, the last slide of a presentation, a student’s drifting attention in class. Unaware of what would come.</p>
+                        <p>Twelve minutes past.</p>
+                        <p>In a blink of an eye, the soft shake everybody thought was harmless turned violent. The earthquake went on for a minute or two.</p>
+                        <p>That 7.4 magnitude disturbed everyone, but even when the dust had barely settled in, while the government was still counting and listing the number of affected families for the relief operations and cash assistance, Euseb Jhian Labartine, April Raya Espinosa, and Aimer Lumaan were already on their way to send help to the ground zero.</p>
+                        <h3>𝑨 𝒅𝒊𝒈𝒊𝒕𝒂𝒍 𝒄𝒓𝒚 𝒇𝒐𝒓 𝒉𝒆𝒍𝒑</h3>
+                        <p>For these first responders, the call to action wasn't a formal alert; it was a desperate post on a feed.</p>
+                        <p>“𝙄 𝙘𝙖𝙢𝙚 𝙖𝙘𝙧𝙤𝙨𝙨 𝙖 𝙥𝙤𝙨𝙩 𝙛𝙧𝙤𝙢 𝙢𝙮 𝙨𝙞𝙨𝙩𝙚𝙧-𝙞𝙣-𝙡𝙖𝙬. 𝙄'𝙫𝙚 [𝙖𝙡𝙨𝙤] 𝙨𝙚𝙚𝙣 𝙨𝙚𝙫𝙚𝙧𝙖𝙡 𝙥𝙤𝙨𝙩𝙨 𝙝𝙞𝙜𝙝𝙡𝙞𝙜𝙝𝙩𝙞𝙣𝙜 𝙩𝙝𝙚𝙞𝙧 𝙪𝙧𝙜𝙚𝙣𝙩 𝙣𝙚𝙚𝙙 𝙛𝙤𝙧 𝙘𝙡𝙚𝙖𝙣 𝙬𝙖𝙩𝙚𝙧,” said Lumaan.</p>
+                        <p>For Espinosa, the words on the screen were a gut punch. “𝙎𝙚𝙚𝙞𝙣𝙜 𝙩𝙝𝙚 𝙥𝙡𝙚𝙖𝙨 𝙤𝙛 𝙘𝙧𝙮 𝙛𝙧𝙤𝙢 𝙤𝙪𝙧 𝙤𝙬𝙣 𝙥𝙚𝙤𝙥𝙡𝙚 𝙞𝙨 𝙝𝙚𝙖𝙧𝙩𝙗𝙧𝙚𝙖𝙠𝙞𝙣𝙜. 𝘿𝙞𝙡𝙞 𝙡𝙖𝙡𝙞𝙢 𝙢𝙖𝙜𝙪𝙩𝙢𝙖𝙣 𝙙𝙪𝙧𝙞𝙣𝙜 𝙖𝙣 𝙚𝙢𝙚𝙧𝙜𝙚𝙣𝙘𝙮.” (It's not easy to be hungry during an emergency.)</p>
+                        <p>And in Mati City, Mati Doctor's College, Inc.'s former Supreme Student Council Vice President, Labartine, saw the same cries and made a decision that would involve the entire school.</p>
+                        <h3>𝑭𝒓𝒐𝒎 𝒈𝒓𝒐𝒖𝒑 𝒐𝒇 𝒇𝒓𝒊𝒆𝒏𝒅𝒔 𝒂𝒏𝒅 𝒄𝒍𝒂𝒔𝒔𝒎𝒂𝒕𝒆𝒔 𝒕𝒐 𝒄𝒐𝒎𝒎𝒖𝒏𝒊𝒕𝒊𝒆𝒔</h3>
+                        <p>Labartine's academic world transformed into a supply hub. With the blessing of the administration, he turned lecture halls into staging areas. “𝙒𝙚 𝙘𝙤𝙤𝙧𝙙𝙞𝙣𝙖𝙩𝙚𝙙 𝙬𝙞𝙩𝙝 𝙩𝙝𝙚 𝙎𝙆 𝘾𝙝𝙖𝙞𝙧𝙢𝙖𝙣 𝙤𝙛 𝙎𝙖𝙣 𝙄𝙜𝙣𝙖𝙘𝙞𝙤 𝙩𝙤 𝙚𝙣𝙨𝙪𝙧𝙚 𝙩𝙝𝙚 𝙨𝙪𝙥𝙥𝙡𝙞𝙚𝙨 𝙧𝙚𝙖𝙘𝙝𝙚𝙙 𝙩𝙝𝙤𝙨𝙚 𝙬𝙝𝙤 𝙣𝙚𝙚𝙙𝙚𝙙 𝙩𝙝𝙚 𝙢𝙤𝙨𝙩,” he explained. They navigated broken roads not with a government map, but with a moral compass, prioritizing communities that official aid had yet to find.</p>
+                        <p>While Labartine mobilized an entire campus, Espinosa was activating a different kind of network: the bond of friendship. She didn't have a school administration behind her; she had her friends and a shared resolve. In coordination with LUMON Community through a friend, their operation targeted the overlooked area of San Isidro.</p>
+                        <p>With the links he built in his previous organizations where he served as the leader, Lumaan would be relying heavily on the kindness of his connections who would help him in his call for donations. Armed with his loyal friends, he knew their operation would be a success.</p>
+                        <h3>𝑻𝒉𝒆 𝒖𝒏𝒎𝒆𝒕 𝒏𝒆𝒆𝒅𝒔 𝒂𝒏𝒅 𝒕𝒉𝒆 𝒍𝒆𝒔𝒔𝒐𝒏𝒔 𝒂𝒎𝒊𝒅𝒔𝒕 𝒕𝒉𝒆 𝒄𝒓𝒊𝒔𝒊𝒔</h3>
+                        <p>Their view reveals the stark truth. The most critical need remains devastatingly simple: clean water.</p>
+                        <p>But Espinosa, who saw the direct impact of delays, points to a deeper failure: “𝙏𝙝𝙚 𝙢𝙤𝙨𝙩 𝙪𝙣𝙢𝙚𝙩 𝙣𝙚𝙚𝙙 𝙞𝙨 𝙩𝙝𝙚 𝙨𝙚𝙣𝙨𝙚 𝙤𝙛 𝙪𝙧𝙜𝙚𝙣𝙘𝙮. 𝙏𝙝𝙚 𝙚𝙛𝙛𝙞𝙘𝙞𝙚𝙣𝙘𝙮 𝙨𝙝𝙤𝙪𝙡𝙙 𝙗𝙚 𝙨𝙚𝙧𝙫𝙞𝙘𝙚 𝙩𝙤𝙬𝙖𝙧𝙙𝙨 𝙩𝙝𝙚𝙢.”</p>
+                        <p>The lesson from this ad-hoc operation is written in the dust of Manay. As Lumaan observed, “𝙚𝙫𝙚𝙣 𝙖 𝙥𝙧𝙞𝙫𝙖𝙩𝙚 𝙞𝙣𝙙𝙞𝙫𝙞𝙙𝙪𝙖𝙡 𝙘𝙖𝙣 𝙢𝙖𝙠𝙚 𝙖 𝙢𝙚𝙖𝙣𝙞𝙣𝙜𝙛𝙪𝙡 𝙙𝙞𝙛𝙛𝙚𝙧𝙚𝙣𝙘𝙚,” and the spirit of bayanihan is alive.</p>
+                        <p>Yet, Labartine's takeaway underscores the systemic flaw: “𝙎𝙩𝙧𝙤𝙣𝙜 𝙘𝙤𝙤𝙧𝙙𝙞𝙣𝙖𝙩𝙞𝙤𝙣 𝙖𝙣𝙙 𝙤𝙥𝙚𝙣 𝙘𝙤𝙢𝙢𝙪𝙣𝙞𝙘𝙖𝙩𝙞𝙤𝙣 𝙗𝙚𝙩𝙬𝙚𝙚𝙣 𝙡𝙤𝙘𝙖𝙡 𝙡𝙚𝙖𝙙𝙚𝙧𝙨, 𝙫𝙤𝙡𝙪𝙣𝙩𝙚𝙚𝙧𝙨, 𝙖𝙣𝙙 𝙙𝙤𝙣𝙤𝙧𝙨 𝙖𝙧𝙚 𝙩𝙝𝙚 𝙛𝙤𝙪𝙣𝙙𝙖𝙩𝙞𝙤𝙣 𝙤𝙛 𝙖𝙣 𝙚𝙛𝙛𝙚𝙘𝙩𝙞𝙫𝙚 𝙧𝙚𝙨𝙥𝙤𝙣𝙨𝙚.”</p>
+                        <p>Their efforts are a breathtaking display of humanity. But the fact that a student had to become a logistics commander and a group of friends had to become first responders reveals a system operating in a devastating manner. They are the heroes of this story, but their existence is a silent alarm.</p>
+                        <p><em>𝘏𝘰𝘸 𝘭𝘰𝘯𝘨 𝘤𝘢𝘯 𝘢 𝘤𝘰𝘮𝘮𝘶𝘯𝘪𝘵𝘺 𝘳𝘶𝘯 𝘰𝘯 𝘵𝘩𝘦 𝘤𝘰𝘶𝘳𝘢𝘨𝘦 𝘰𝘧 𝘪𝘵𝘴 𝘺𝘰𝘶𝘵𝘩 𝘢𝘯𝘥 𝘵𝘩𝘦 𝘴𝘵𝘳𝘦𝘯𝘨𝘵𝘩 𝘰𝘧 𝘪𝘵𝘴 𝘧𝘳𝘪𝘦𝘯𝘥𝘴𝘩𝘪𝘱𝘴 𝘢𝘯𝘥 𝘤𝘰𝘯𝘯𝘦𝘤𝘵𝘪𝘰𝘯𝘴 𝘣𝘦𝘧𝘰𝘳𝘦 𝘵𝘩𝘦 𝘴𝘺𝘴𝘵𝘦𝘮𝘴 𝘣𝘶𝘪𝘭𝘵 𝘵𝘰 𝘱𝘳𝘰𝘵𝘦𝘤𝘵 𝘵𝘩𝘦𝘮 𝘧𝘪𝘯𝘢𝘭𝘭𝘺 𝘴𝘩𝘰𝘸 𝘶𝘱?</em></p>
+                        <p>#iBalita #PeopleTruthIntegrity See less</p>
+                    </div>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-gray-300 py-4">
+        <div class="container mx-auto px-4 text-center flex flex-col items-center space-y-4">
+            <div class="space-y-2">
+                <p class="text-lg font-bold text-white">Follow us on:</p>
+                <div class="flex justify-center space-x-6 text-2xl">
+                    <a href="https://web.facebook.com/MadayawTV" class="group flex flex-col items-center hover:text-blue-500 transition-colors duration-300" target="_blank" rel="noopener noreferrer">
+                        <svg class="w-8 h-8 fill-current" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 2.04c-5.52 0-10 4.48-10 10s4.48 10 10 10 10-4.48 10-10-4.48-10-10-10zm2.5 5.5l.5-3.5h-3v2c0 1.5.5 2.5 2.5 2.5zm-2.5 4v6h-3v-6h-2v-3h2v-2.5c0-2.5 1.5-4 4-4h3.5v3h-2.5c-1.5 0-2 .5-2 2v2.5h4v3h-4z"/></svg>
+                        <span class="block text-sm font-semibold mt-1">Facebook</span>
+                    </a>
+                    <a href="https://www.instagram.com/ikawbalita" class="group flex flex-col items-center hover:text-pink-500 transition-colors duration-300" target="_blank" rel="noopener noreferrer">
+                        <svg class="w-8 h-8 fill-current" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07c3.252.155 4.939 2.106 5.068 5.308.064 1.636.064 2.155.064 6.002 0 3.847 0 4.365-.064 6.002-.129 3.202-1.796 5.153-5.068 5.308-1.266.06-1.646.07-4.85.07-3.204 0-3.584-.012-4.85-.07-3.252-.155-4.939-2.106-5.068-5.308-.064-1.636-.064-2.155-.064-6.002 0-3.847 0-4.365.064-6.002.129-3.202 1.796-5.153 5.068-5.308 1.266-.06 1.646-.07 4.85-.07zm-2.85 1.837c-3.111 0-3.565.012-4.825.07-2.923.139-4.453 1.956-4.57 4.93-.058 1.554-.058 2.052-.058 5.655s0 4.101.058 5.655c.117 2.973 1.647 4.791 4.57 4.93 1.26.058 1.714.07 4.825.07s3.565-.012 4.825-.07c2.923-.139 4.453-1.956 4.57-4.93.058-1.554.058-2.052.058-5.655s0-4.101-.058-5.655c-.117-2.974-1.647-4.792-4.57-4.93-1.26-.058-1.714-.07-4.825-.07zm0 2.5c3.085 0 3.491.011 4.74.067 2.656.126 4.026 1.543 4.156 4.156.059 1.25.059 1.655.059 4.74s0 3.49-.059 4.74c-.13 2.613-1.5 4.029-4.156 4.156-1.249.058-1.655.067-4.74.067s-3.491-.011-4.74-.067c-2.656-.126-4.026-1.543-4.156-4.156-.059-1.25-.059-1.655-.059-4.74s0-3.49.059-4.74c.13-2.613 1.5-4.029 4.156-4.156 1.249-.058 1.655-.067 4.74-.067zm-1.25 1.5h1.25c2.485 0 4.5 2.015 4.5 4.5s-2.015 4.5-4.5 4.5-4.5-2.015-4.5-4.5 2.015-4.5 4.5-4.5zm0 1.5c-1.657 0-3 1.343-3 3s1.343 3 3 3 3-1.343 3-3-1.343-3-3-3zm5.75-.75c-.69 0-1.25-.56-1.25-1.25s.56-1.25 1.25-1.25 1.25.56 1.25 1.25-.56 1.25-1.25 1.25z"/></svg>
+                        <span class="block text-sm font-semibold mt-1">Instagram</span>
+                    </a>
+                    <a href="#" class="group flex flex-col items-center hover:text-red-600 transition-colors duration-300" target="_blank" rel="noopener noreferrer">
+                        <svg class="w-8 h-8 fill-current" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 2.04c-5.52 0-10 4.48-10 10s4.48 10 10 10 10-4.48 10-10-4.48-10-10-10zm4.5 13.5l-5 3.5v-7l5 3.5zm3.5-2.5c-.2-.6-.4-1.2-.8-1.8-.4-.6-.9-1.1-1.5-1.5a4.2 4.2 0 00-2-1.2c-1.3-.3-2.6-.5-4-.5s-2.7.2-4 .5c-.7.2-1.3.6-1.9 1.2s-1.1 1.2-1.5 1.8c-.4.6-.7 1.2-.8 1.8-.1.6-.1 1.2-.1 1.8s.1 1.2.1 1.8c.1.6.4 1.2.8 1.8s.9 1.1 1.5 1.5a4.2 4.2 0 002 1.2c1.3.3 2.6.5 4 .5s2.7-.2 4-.5c.7-.2 1.3-.6 1.9-1.2s1.1-1.2 1.5-1.8c.4-.6.7-1.2-.8-1.8.1-.6.1-1.2.1-1.8s-.1-1.2-.1-1.8z"/></svg>
+                        <span class="block text-sm font-semibold mt-1">YouTube</span>
+                    </a>
+                    <a href="#" class="group flex flex-col items-center hover:text-black transition-colors duration-300" target="_blank" rel="noopener noreferrer">
+                        <svg class="w-8 h-8 fill-current" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12.3 2.1c.1.3.2.7.2 1v6.7c0 .4-.2.8-.5 1-.3.2-.7.3-1.1.1l-2.4-.7c-.3-.1-.5-.4-.5-.8V4.2c0-2-.8-3.4-2.8-3.6h-.1C3.5 2.1 2 4.1 2 6.7v10.4c0 3.8 3.1 6.9 6.9 6.9 3.4 0 5.4-2.1 6.2-4.1.2-.5.1-1.1-.3-1.5-.4-.4-1-.5-1.5-.3-.7.3-1.9.9-3.2.9-2.3 0-4.1-1.8-4.1-4.1V10.7c0-.5.4-.9.9-.9.4 0 .8.4.9.8v5.5c0 .3.2.6.5.7l2.4.7c.3.1.5-.2.5-.5V8.1c0-1.1 0-2.2.1-3.3.1-1 .5-2 1.4-2.5 1.1-.5 2.4-.1 3.2.8.5.5.7 1.2.7 1.9v8.3c0 1.1-.9 2-2 2h-1c-1.1 0-2-.9-2-2V9.6c0-1.3-.9-2.4-2.2-2.4H12c-.5 0-1-.4-1.2-.9-.2-.5 0-1.1.4-1.4.3-.3.8-.4 1.2-.1.4.3.7.8.9 1.3.1.2.3.4.5.5z"/></svg>
+                        <span class="block text-sm font-semibold mt-1">TikTok</span>
+                    </a>
+                </div>
+            </div>
+            <p class="text-center text-gray-500 text-xs mt-4">&copy; 2025 Madayaw TV Entertainment. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Minimal JS for Mobile Menu -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+            const mainNav = document.getElementById('main-nav');
+
+            mobileMenuBtn.addEventListener('click', () => {
+                mainNav.classList.toggle('hidden');
+            });
+        });
+    </script>
+</body>
+</html>

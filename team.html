@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Team - Madayaw TV Entertainment</title>
+    <link rel="icon" type="images" href="mtv.jpg">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap');
+        body { font-family: 'Poppins', sans-serif; background-color: #f8f9fa; }
+        .nav-link { position: relative; transition: color 0.3s ease; }
+        .nav-link::after { content: ''; position: absolute; width: 0; height: 2px; bottom: -5px; left: 0; background-color: #f59e0b; transition: width 0.3s ease; }
+        .nav-link:hover::after { width: 100%; }
+        .team-card { transition: transform 0.3s ease, box-shadow 0.3s ease; }
+        .team-card:hover { transform: translateY(-10px); box-shadow: 0 15px 30px rgba(0,0,0,0.1); }
+    </style>
+</head>
+<body class="bg-gray-100 text-gray-800">
+    
+    <!-- Header & Navigation -->
+    <header class="bg-white shadow-sm sticky top-0 z-50">
+        <div class="container mx-auto px-4 py-4 flex justify-between items-center">
+            <!-- Wrapper for Logo and Mobile Menu Button -->
+            <div class="flex justify-between items-center w-full md:w-auto">
+                <a href="index.html" class="text-2xl font-extrabold text-[#f59e0b] tracking-wider flex items-center cursor-pointer">
+                    Madayaw <span class="text-[#e21b1b]">TV</span> <span class="text-[#2563eb]">Entertainment</span>
+                    <img src="mtv.jpg" alt="Madayaw TV Entertainment Logo" class="w-8 h-8 ml-2">
+                </a>
+                <!-- Mobile menu button -->
+                <div class="md:hidden">
+                    <button id="mobile-menu-btn" class="text-gray-600 focus:outline-none" aria-label="Toggle Menu">
+                        <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path></svg>
+                    </button>
+                </div>
+            </div>
+            
+            <nav id="main-nav" class="hidden md:flex flex-col md:flex-row space-y-2 md:space-y-0 md:space-x-8 text-base font-semibold items-center md:static absolute top-full left-0 w-full bg-white md:bg-transparent shadow-md md:shadow-none p-6 md:p-0 transition-all duration-300 ease-in-out">
+               <a href="about.html" class="nav-link text-gray-700 hover:text-[#2563eb] py-2">About Us</a>
+                <a href="team.html" class="nav-link text-gray-700 hover:text-[#2563eb] py-2">Departments</a>
+                <a href="charity.html" class="nav-link text-gray-700 hover:text-[#2563eb] py-2">Charity Works</a>
+                <a href="contact.html" class="nav-link text-gray-700 hover:text-[#2563eb] py-2">Contact Us</a>
+                <!-- Cart Icon -->
+                <div class="relative flex items-center ml-4">
+                    <button id="cart-button" class="relative text-gray-700 hover:text-[#e21b1b] transition-colors duration-300">
+                        <svg class="w-8 h-8" fill="currentColor" viewBox="0 0 24 24"><path d="M7 18c-1.1 0-1.99.9-1.99 2S5.9 22 7 22s2-.9 2-2-.9-2-2-2zM1 2v2h2l3.6 7.59-1.35 2.45c-.16.28-.25.61-.25.96 0 1.1.9 2 2 2h12v-2H7.42c-.14 0-.25-.11-.25-.25l.03-.12.9-1.63h7.45c.75 0 1.41-.41 1.75-1.03l3.58-6.49c.08-.14.12-.31.12-.48 0-.55-.45-1-1-1H5.21l-.94-2H1zm16 16c-1.1 0-1.99.9-1.99 2s.9 2 2 2 2-.9 2-2-.9-2-2-2z"/></svg>
+                        <span id="cart-count" class="absolute -top-2 -right-2 bg-[#e21b1b] text-white text-xs rounded-full h-5 w-5 flex items-center justify-center font-bold">0</span>
+                    </button>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- Team Section -->
+        <section id="team" class="py-20 md:py-24">
+            <div class="container mx-auto px-4 text-center">
+                <h2 class="text-4xl font-extrabold text-gray-900 mb-4">Meet Our Team</h2>
+                <p class="text-lg md:text-xl max-w-3xl mx-auto text-gray-700 mb-12 leading-relaxed">
+                    The creative minds and driving force behind Madayaw TV Entertainment. We are a passionate group of storytellers, innovators, and media professionals.
+                </p>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8 lg:gap-12">
+                    <!-- Team Member 1 -->
+                    <div class="team-card bg-white rounded-xl shadow-lg overflow-hidden text-center p-8">
+                        <img class="w-32 h-32 rounded-full mx-auto mb-4 object-cover" src="https://placehold.co/200x200/2563eb/FFFFFF" alt="Team Member 1">
+                        <h3 class="text-xl font-bold text-gray-800">Stephen Amomompon</h3>
+                        <p class="text-gray-500 font-semibold">CEO & Founder</p>
+                        <p class="text-gray-600 mt-4 text-sm">The visionary leader who started it all. Lynielo's passion for media and community drives the company's mission.</p>
+                    </div>
+
+                    <!-- Team Member 2 -->
+                    <div class="team-card bg-white rounded-xl shadow-lg overflow-hidden text-center p-8">
+                        <img class="w-32 h-32 rounded-full mx-auto mb-4 object-cover" src="https://placehold.co/200x200/e21b1b/FFFFFF" alt="Team Member 2">
+                        <h3 class="text-xl font-bold text-gray-800">Jane Doe</h3>
+                        <p class="text-gray-500 font-semibold">Head of Production</p>
+                        <p class="text-gray-600 mt-4 text-sm">Jane orchestrates all visual projects, from livestreaming to cinematic productions, with a keen eye for detail.</p>
+                    </div>
+
+                    <!-- Team Member 3 -->
+                    <div class="team-card bg-white rounded-xl shadow-lg overflow-hidden text-center p-8">
+                        <img class="w-32 h-32 rounded-full mx-auto mb-4 object-cover" src="https://placehold.co/200x200/f59e0b/FFFFFF" alt="Team Member 3">
+                        <h3 class="text-xl font-bold text-gray-800">John Smith</h3>
+                        <p class="text-gray-500 font-semibold">Lead News Anchor</p>
+                        <p class="text-gray-600 mt-4 text-sm">The voice of 'Ikaw Balita', John delivers trending news with charisma and journalistic integrity.</p>
+                    </div>
+
+                    <!-- Add more team members as needed -->
+
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-gray-300 py-10">
+        <div class="container mx-auto px-4 text-center flex flex-col items-center space-y-4">
+            <div class="space-y-2">
+                <p class="text-lg font-bold text-white">Follow us on:</p>
+                <div class="flex justify-center space-x-6 text-2xl">
+                    <a href="https://web.facebook.com/MadayawTV" class="group flex flex-col items-center hover:text-blue-500 transition-colors duration-300" target="_blank" rel="noopener noreferrer">
+                        <svg class="w-8 h-8 fill-current" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 2.04c-5.52 0-10 4.48-10 10s4.48 10 10 10 10-4.48 10-10-4.48-10-10-10zm2.5 5.5l.5-3.5h-3v2c0 1.5.5 2.5 2.5 2.5zm-2.5 4v6h-3v-6h-2v-3h2v-2.5c0-2.5 1.5-4 4-4h3.5v3h-2.5c-1.5 0-2 .5-2 2v2.5h4v3h-4z"/></svg>
+                        <span class="block text-sm font-semibold mt-1">Facebook</span>
+                    </a>
+                    <a href="https://www.instagram.com/ikawbalita" class="group flex flex-col items-center hover:text-pink-500 transition-colors duration-300" target="_blank" rel="noopener noreferrer">
+                        <svg class="w-8 h-8 fill-current" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07c3.252.155 4.939 2.106 5.068 5.308.064 1.636.064 2.155.064 6.002 0 3.847 0 4.365-.064 6.002-.129 3.202-1.796 5.153-5.068 5.308-1.266.06-1.646.07-4.85.07-3.204 0-3.584-.012-4.85-.07-3.252-.155-4.939-2.106-5.068-5.308-.064-1.636-.064-2.155-.064-6.002 0-3.847 0-4.365.064-6.002.129-3.202 1.796-5.153 5.068-5.308 1.266-.06 1.646-.07 4.85-.07zm-2.85 1.837c-3.111 0-3.565.012-4.825.07-2.923.139-4.453 1.956-4.57 4.93-.058 1.554-.058 2.052-.058 5.655s0 4.101.058 5.655c.117 2.973 1.647 4.791 4.57 4.93 1.26.058 1.714.07 4.825.07s3.565-.012 4.825-.07c2.923-.139 4.453-1.956 4.57-4.93.058-1.554.058-2.052.058-5.655s0-4.101-.058-5.655c-.117-2.974-1.647-4.792-4.57-4.93-1.26-.058-1.714-.07-4.825-.07zm0 2.5c3.085 0 3.491.011 4.74.067 2.656.126 4.026 1.543 4.156 4.156.059 1.25.059 1.655.059 4.74s0 3.49-.059 4.74c-.13 2.613-1.5 4.029-4.156 4.156-1.249.058-1.655.067-4.74.067s-3.491-.011-4.74-.067c-2.656-.126-4.026-1.543-4.156-4.156-.059-1.25-.059-1.655-.059-4.74s0-3.49.059-4.74c.13-2.613 1.5-4.029 4.156-4.156 1.249-.058 1.655-.067 4.74-.067zm-1.25 1.5h1.25c2.485 0 4.5 2.015 4.5 4.5s-2.015 4.5-4.5 4.5-4.5-2.015-4.5-4.5 2.015-4.5 4.5-4.5zm0 1.5c-1.657 0-3 1.343-3 3s1.343 3 3 3 3-1.343 3-3-1.343-3-3-3zm5.75-.75c-.69 0-1.25-.56-1.25-1.25s.56-1.25 1.25-1.25 1.25.56 1.25 1.25-.56 1.25-1.25 1.25z"/></svg>
+                        <span class="block text-sm font-semibold mt-1">Instagram</span>
+                    </a>
+                    <a href="#" class="group flex flex-col items-center hover:text-red-600 transition-colors duration-300" target="_blank" rel="noopener noreferrer">
+                        <svg class="w-8 h-8 fill-current" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 2.04c-5.52 0-10 4.48-10 10s4.48 10 10 10 10-4.48 10-10-4.48-10-10-10zm4.5 13.5l-5 3.5v-7l5 3.5zm3.5-2.5c-.2-.6-.4-1.2-.8-1.8-.4-.6-.9-1.1-1.5-1.5a4.2 4.2 0 00-2-1.2c-1.3-.3-2.6-.5-4-.5s-2.7.2-4 .5c-.7.2-1.3.6-1.9 1.2s-1.1 1.2-1.5 1.8c-.4.6-.7 1.2-.8 1.8-.1.6-.1 1.2-.1 1.8s.1 1.2.1 1.8c.1.6.4 1.2.8 1.8s.9 1.1 1.5 1.5a4.2 4.2 0 002 1.2c1.3.3 2.6.5 4 .5s2.7-.2 4-.5c.7-.2 1.3-.6 1.9-1.2s1.1-1.2 1.5-1.8c.4-.6.7-1.2.8-1.8.1-.6.1-1.2.1-1.8s-.1-1.2-.1-1.8z"/></svg>
+                        <span class="block text-sm font-semibold mt-1">YouTube</span>
+                    </a>
+                    <a href="#" class="group flex flex-col items-center hover:text-black transition-colors duration-300" target="_blank" rel="noopener noreferrer">
+                        <svg class="w-8 h-8 fill-current" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12.3 2.1c.1.3.2.7.2 1v6.7c0 .4-.2.8-.5 1-.3.2-.7.3-1.1.1l-2.4-.7c-.3-.1-.5-.4-.5-.8V4.2c0-2-.8-3.4-2.8-3.6h-.1C3.5 2.1 2 4.1 2 6.7v10.4c0 3.8 3.1 6.9 6.9 6.9 3.4 0 5.4-2.1 6.2-4.1.2-.5.1-1.1-.3-1.5-.4-.4-1-.5-1.5-.3-.7.3-1.9.9-3.2.9-2.3 0-4.1-1.8-4.1-4.1V10.7c0-.5.4-.9.9-.9.4 0 .8.4.9.8v5.5c0 .3.2.6.5.7l2.4.7c.3.1.5-.2.5-.5V8.1c0-1.1 0-2.2.1-3.3.1-1 .5-2 1.4-2.5 1.1-.5 2.4-.1 3.2.8.5.5.7 1.2.7 1.9v8.3c0 1.1-.9 2-2 2h-1c-1.1 0-2-.9-2-2V9.6c0-1.3-.9-2.4-2.2-2.4H12c-.5 0-1-.4-1.2-.9-.2-.5 0-1.1.4-1.4.3-.3.8-.4 1.2-.1.4.3.7.8.9 1.3.1.2.3.4.5.5z"/></svg>
+                        <span class="block text-sm font-semibold mt-1">TikTok</span>
+                    </a>
+                </div>
+            </div>
+            <p class="text-center text-gray-500 text-xs mt-4">&copy; 2025 Madayaw TV Entertainment. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Minimal JS for Mobile Menu and Cart -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+            const mainNav = document.getElementById('main-nav');
+
+            mobileMenuBtn.addEventListener('click', () => {
+                mainNav.classList.toggle('hidden');
+            });
+        });
+    </script>
+</body>
+</html>
